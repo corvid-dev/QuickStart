@@ -1,0 +1,9 @@
+build/
+*.asi
+*.dll
+*.lib
+*.obj
+*.pdb
+*.exe
+*.log
+!/QuickStart.asi
